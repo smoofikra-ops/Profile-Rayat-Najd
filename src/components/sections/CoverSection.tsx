@@ -42,7 +42,7 @@ export function CoverSection() {
         >
           {/* English Identity */}
           <div className="flex flex-col items-start">
-            <EditableText as="h1" className="text-white font-sans text-2xl font-bold tracking-[0.15em] uppercase leading-none mb-1 drop-shadow-md">
+            <EditableText as="p" className="text-white font-sans text-2xl font-bold tracking-[0.15em] uppercase leading-none mb-1 drop-shadow-md">
               Rayat Najd
             </EditableText>
             <EditableText as="span" className="text-brand-gold font-sans text-[10px] tracking-[0.25em] uppercase font-semibold drop-shadow">

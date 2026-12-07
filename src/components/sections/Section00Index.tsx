@@ -108,7 +108,7 @@ export function Section00Index({ pageNumber, pages }: Section00IndexProps) {
         {/* Top Header */}
         <div className="flex items-center justify-between border-b border-brand-gold/30 pb-2 mb-2">
           <div className="flex items-center gap-3">
-            <EditableText as="h1" className="font-arabic text-brand-forest text-2xl font-bold !mb-0">
+            <EditableText as="h2" className="font-arabic text-brand-forest text-2xl font-bold !mb-0">
               فهرس المحتويات
             </EditableText>
             <span className="text-brand-gold/60 text-lg font-sans">•</span>

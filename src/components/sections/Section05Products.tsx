@@ -431,7 +431,7 @@ export function Section05Products({ startPageNumber = 14 }: { startPageNumber?: 
 
             {/* Center Announcement */}
             <div className="text-center my-auto bg-black/45 backdrop-blur-xs p-6 rounded-2xl border border-white/20 shadow-2xl">
-              <EditableText as="h1" className="text-white font-sans text-2xl font-bold tracking-wider uppercase mb-1">
+              <EditableText as="h2" className="text-white font-sans text-2xl font-bold tracking-wider uppercase mb-1">
                 The Rayat Najd Plant Collection
               </EditableText>
               <EditableText as="h2" className="text-brand-gold font-arabic text-2xl font-bold mb-3" dir="rtl">
@@ -501,7 +501,7 @@ export function Section05Products({ startPageNumber = 14 }: { startPageNumber?: 
                     <span className="text-brand-gold font-sans text-[10px] tracking-[0.3em] uppercase font-bold block mb-1">
                       Botanical Category 0{index + 1}
                     </span>
-                    <EditableText as="h1" className="text-white font-sans text-3xl font-bold tracking-wide uppercase mb-1">
+                    <EditableText as="h2" className="text-white font-sans text-3xl font-bold tracking-wide uppercase mb-1">
                       {cat.en}
                     </EditableText>
                     <EditableText as="h2" className="text-brand-gold font-arabic text-3xl font-bold mb-3" dir="rtl">
