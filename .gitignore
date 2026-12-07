@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+profile-v2/img_web/
+profile-v2/profile_web.html
+profile-v2/out/
